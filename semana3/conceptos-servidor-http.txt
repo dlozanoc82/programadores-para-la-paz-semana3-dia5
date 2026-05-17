@@ -1,47 +1,47 @@
 Conceptos básicos de servidor y HTTP – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Daniel Alexander Lozano Cardoso
+Fecha: 5 de mayo de 2026
+Nombre de la rama: daniel-alexander-lozano-cardoso
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un cliente en la web?
 
-Respuesta:
+Respuesta: Un cliente en la web es el dispositivo o aplicación que hace solicitudes a un servidor para obtener información. Por ejemplo, cuando abrimos una página en el navegador, el navegador actúa como cliente. Su función es mostrar la información que recibe del servidor al usuario.
 
 2. ¿Qué es un servidor?
 
-Respuesta:
+Respuesta: Un servidor es un programa o computador encargado de recibir solicitudes y responderlas con información. En esta práctica, el servidor fue creado con Node.js y responde a diferentes rutas..
 
 3. ¿Qué es HTTP explicado de forma sencilla?
 
-Respuesta:
+Respuesta: HTTP es el protocolo que permite la comunicación entre un cliente y un servidor en internet. Gracias a HTTP, un navegador puede pedir información y recibir respuestas. Es como el idioma que utilizan para entenderse entre sí.
 
 4. ¿Qué es una request o solicitud?
 
-Respuesta:
+Respuesta: Una request o solicitud es el mensaje que envía el cliente al servidor para pedir información o realizar una acción. Por ejemplo, cuando escribimos una dirección en el navegador, se envía una solicitud al servidor. El servidor luego procesa esa petición y responde.
 
 5. ¿Qué es una response o respuesta?
 
-Respuesta:
+Respuesta: La response o respuesta es la información que el servidor envía al cliente después de recibir una solicitud. Puede ser un mensaje, una página web o datos específicos. En esta práctica, el servidor respondía con mensajes de bienvenida y propuestas.
 
 6. ¿Para qué sirve el método GET?
 
-Respuesta:
+Respuesta: El método GET sirve para solicitar información al servidor sin modificar los datos. Se utiliza principalmente para consultar contenido o visualizar información. En esta práctica, GET permitió mostrar mensajes y listas de propuestas.
 
 7. ¿Para qué sirve el método POST?
 
-Respuesta:
+Respuesta: El método POST sirve para enviar información desde el cliente hacia el servidor. Generalmente se usa para registrar datos o crear nuevos contenidos. En esta práctica, POST permitió enviar propuestas al servidor de la comunidad.
 
 8. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: El comando npm start ejecuta el archivo principal configurado en los scripts del proyecto. En esta práctica, iniciaba el archivo servidor.js usando Node.js. Gracias a esto, el servidor comenzaba a funcionar en el puerto 3000.
 
 9. ¿Qué mensaje viste al abrir http://localhost:3000?
 
-Respuesta:
+Respuesta: Luego de modificar el mensaje, y volver a abrir http://localhost:3000 apareció un mensaje de bienvenida para la comunidad de la Vereda Dindalito Sena. El mensaje invitaba a compartir información, ideas y trabajar juntos por el bienestar de la vereda. Era una bienvenida amigable y comunitaria. Mensaje: "🤝 ¡Bienvenidos a la comunidad de la Vereda Dindalito Sena! Aquí compartimos información, ideas y trabajamos juntos por el bienestar de nuestra vereda."
 
 10. ¿Cómo se relaciona un servidor con una plataforma participativa?
 
-Respuesta:
+Respuesta: Un servidor se relaciona con una plataforma participativa porque es el encargado de recibir, procesar y responder la información que envían los usuarios. Gracias al servidor, las personas pueden consultar contenidos, enviar propuestas y participar activamente dentro de la plataforma. Además, permite organizar la información de la comunidad y compartirla de manera rápida y accesible. En una plataforma participativa, el servidor ayuda a mantener la comunicación entre los ciudadanos y el sistema, haciendo posible que exista interacción constante. También contribuye a la transparencia y al acceso a la información, ya que almacena y entrega datos cuando los usuarios los necesitan. Por eso, considero que el servidor es una parte fundamental para que una comunidad pueda participar y comunicarse digitalmente de forma organizada.

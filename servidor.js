@@ -1,5 +1,4 @@
 const http = require("http")
-
 const puerto = 3000
 
 const servidor = http.createServer((request, response) => {
@@ -8,7 +7,7 @@ const servidor = http.createServer((request, response) => {
 
   if (request.method === "GET" && request.url === "/") {
     response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" })
-    response.write("Bienvenida comunidad. Este es el servidor de participación.")
+   response.write("🤝 ¡Bienvenidos a la comunidad de la Vereda Dindalito Sena! Aquí compartimos información, ideas y trabajamos juntos por el bienestar de nuestra vereda.");
     response.end()
     return
   }
@@ -42,7 +41,8 @@ const servidor = http.createServer((request, response) => {
   response.end()
 })
 
+//Levantamiento del Servidor
 servidor.listen(puerto, () => {
-  console.log("Servidor funcionando en http://localhost:3000")
-  console.log("Puedes abrir http://localhost:3000 en el navegador.")
+  console.log(`Servidor funcionando en http://localhost:${puerto}`)
+  console.log(`Puedes abrir http://localhost:${puerto} en el navegador.`)
 })

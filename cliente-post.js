@@ -1,6 +1,6 @@
 const http = require("http")
 
-const datos = "Propuesta: crear un canal comunitario de información verificada."
+const datos = "Propuesta: Realizar actividades para recoger fondos destinados a la celebración del Día de la Madre.";
 
 const opciones = {
   hostname: "localhost",
